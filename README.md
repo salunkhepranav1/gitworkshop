@@ -1,2 +1,2 @@
 # gitworkshop
-This is the repositoryfor the git workshop 5 Dec 2026
+This is the repository for the git workshop 5 Dec 2026
